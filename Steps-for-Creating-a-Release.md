@@ -26,10 +26,12 @@ Steps to create a release:
 4. Check to see if any other files need version number updates
 5. on Hudson
     * run paho-java-master-release-01 
-    * make note of repo ID orgeclipsepaho-???? - example orgeclipsepaho-1023
+    * make note of repo ID orgeclipsepaho-???? <br>
+      - example orgeclipsepaho-1023
 6. on Hudson
-    * Update configuration of paho-java-master-release-02 with repo ID from step 5. 
-      Example build goal: nexus-staging:release -pl org.eclipse.paho.client.mqttv3 -am -DstagingRepositoryId=orgeclipsepaho-1023
+    * Update configuration of paho-java-master-release-02 with repo ID from step 5. <br>
+      Example build goal: <br>
+      nexus-staging:release -pl org.eclipse.paho.client.mqttv3 -am -DstagingRepositoryId=orgeclipsepaho-1023
     * run paho-java-master-release-02
 7. on Hudson
     * run paho-java-master-release-03
@@ -37,11 +39,11 @@ Steps to create a release:
     * Example: git tag -a -s v1.2.2 -m "Version 1.2.2 - service release"
 
 
-It takes some time to get new release published in Maven central.
+It takes some time to get new release published in Maven central.<br>
 https://mvnrepository.com/artifact/org.eclipse.paho/org.eclipse.paho.client.mqttv3
 
-Update the following sites with new release information:
-https://projects.eclipse.org/projects/iot.paho/downloads and 
+Update the following sites with new release information: <br>
+https://projects.eclipse.org/projects/iot.paho/downloads <br>
 https://www.eclipse.org/paho/downloads.php
 
 Put a message about new release in Paho mailing list and Forum.
