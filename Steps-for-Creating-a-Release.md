@@ -33,6 +33,6 @@ Steps to create a release:
 7. on Hudson
     * run paho-java-master-release-03
 8. Tag & sign release on Github:
-    * git tag -a -s v1.2.2 -m "Version 1.2.2 - service release"
+    * Example: git tag -a -s v1.2.2 -m "Version 1.2.2 - service release"
 
 
