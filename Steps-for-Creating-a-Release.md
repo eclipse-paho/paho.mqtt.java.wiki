@@ -38,8 +38,8 @@ Steps to create a release:
 8. Tag & sign release on Github:
     * Example: git tag -a -s v1.2.2 -m "Version 1.2.2 - service release"
 
-
-It takes some time to get new release published in Maven central.<br>
+On successful completion of step 8, new release in Maven central is published by nightly scheduled
+cron job. So it may take time to get a new release published in Maven central.<br>
 https://mvnrepository.com/artifact/org.eclipse.paho/org.eclipse.paho.client.mqttv3
 
 Update the following sites with new release information: <br>
