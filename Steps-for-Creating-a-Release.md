@@ -37,3 +37,11 @@ Steps to create a release:
     * Example: git tag -a -s v1.2.2 -m "Version 1.2.2 - service release"
 
 
+It takes some time to get new release published in Maven central.
+https://mvnrepository.com/artifact/org.eclipse.paho/org.eclipse.paho.client.mqttv3
+
+Update the following sites with new release information:
+https://projects.eclipse.org/projects/iot.paho/downloads and 
+https://www.eclipse.org/paho/downloads.php
+
+Put a message about new release in Paho mailing list and Forum.
