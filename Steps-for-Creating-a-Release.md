@@ -26,10 +26,11 @@ Steps to create a release:
 4. Check to see if any other files need version number updates
 5. on Hudson
     * run paho-java-master-release-01 
-    * make note of repo ID orge.eclipse.paho-????
+    * make note of repo ID orgeclipsepaho-???? - example orgeclipsepaho-1023
 6. on Hudson
+    * Update configuration of paho-java-master-release-02 with repo ID from step 5. 
+      Example build goal: nexus-staging:release -pl org.eclipse.paho.client.mqttv3 -am -DstagingRepositoryId=orgeclipsepaho-1023
     * run paho-java-master-release-02
-    * with config altered to add the job id from step 5
 7. on Hudson
     * run paho-java-master-release-03
 8. Tag & sign release on Github:
