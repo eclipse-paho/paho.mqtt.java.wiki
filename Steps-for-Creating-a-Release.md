@@ -10,18 +10,18 @@ Steps to create a release:
 2. mvn release:prepare on the master branch will update the pom files to new release version (??)
    If this step doesn't work, try mvn release:update-versions -DautoVersionSubmodules=true
 3. Review and update (if needed) version numbers in the following files:
-	org.eclipse.paho.client.mqttv3.internal.traceformat/build.xml
-	org.eclipse.paho.client.mqttv3.repository/category.xml
-	org.eclipse.paho.client.mqttv3.repository/pom.xml
-	org.eclipse.paho.client.mqttv3.test/pom.xml
-	org.eclipse.paho.client.mqttv3/META-INF/MANIFEST.MF
-	org.eclipse.paho.client.mqttv3/pom.xml
-	org.eclipse.paho.sample.mqttclient/pom.xml
-	org.eclipse.paho.sample.mqttclient/src/main/scripts/mqtt-client
-	org.eclipse.paho.sample.utility/pom.xml
-	pom.xml
-        MQTTv3.md
-        .github/ISSUE_TEMPLATE
+	org.eclipse.paho.client.mqttv3.internal.traceformat/build.xml \
+	org.eclipse.paho.client.mqttv3.repository/category.xml \
+	org.eclipse.paho.client.mqttv3.repository/pom.xml \
+ 	org.eclipse.paho.client.mqttv3.test/pom.xml \
+	org.eclipse.paho.client.mqttv3/META-INF/MANIFEST.MF \
+	org.eclipse.paho.client.mqttv3/pom.xml \
+	org.eclipse.paho.sample.mqttclient/pom.xml \
+        org.eclipse.paho.sample.mqttclient/src/main/scripts/mqtt-client \
+ 	org.eclipse.paho.sample.utility/pom.xml \
+	pom.xml \
+        MQTTv3.md \
+        .github/ISSUE_TEMPLATE \
         README.md
 4. Check to see if any other files need version number updates
 5. on Hudson
