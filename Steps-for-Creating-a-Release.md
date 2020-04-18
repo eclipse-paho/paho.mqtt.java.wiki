@@ -46,4 +46,7 @@ Update the following sites with new release information: <br>
 https://projects.eclipse.org/projects/iot.paho/downloads <br>
 https://www.eclipse.org/paho/downloads.php
 
-Put a message about new release in Paho mailing list and Forum.
+Put a message about new release in: \
+Paho Forum:  http://eclipse.org/forums/eclipse.paho \
+and Paho mailing list: paho-dev@eclipse.org
+
